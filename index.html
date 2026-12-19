@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>para você</title>
+<meta name="theme-color" content="#F8DCE5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;1,400;1,500&family=Figtree:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="hearts" aria-hidden="true"></div>
+
+<main>
+  <!-- TELA 1 · A CARTA -->
+  <section id="letter" class="screen is-active" aria-label="carta">
+    <figure class="print">
+      <img src="assets/photo.jpg" width="900" height="1200" alt="Foto dela sorrindo, segurando uma caixa rosa">
+    </figure>
+    <div class="note">
+      <p class="message">oiii cabecuda, felizz aniversariooo meu amor, eu espero que seu dia seja tão incrivel quanto voce. desde que te conheci, venho aprendendo a ser um ser humano melhor e desejando ser ainda mais por voce. Sou completamente devoto a você e quero te mostrar todos os dias o quanto eu te amo, aliás, clica nesse botaozinho aqui embaixo:</p>
+      <button id="go" class="go" type="button">aqui autistinha</button>
+    </div>
+  </section>
+
+  <!-- TELA 2 · AS TRÊS GERBERAS -->
+  <section id="gerberas" class="screen" aria-label="gerberas" inert>
+    <div id="bouquet" class="stage"></div>
+
+    <div id="player" class="player">
+      <button id="pp" type="button" aria-label="tocar música">
+        <svg class="i-play" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg>
+      </button>
+      <span class="track"><b>can't take my eyes off you</b><small>frankie valli</small></span>
+      <span class="hint">toque para ouvir</span>
+      <a id="alt" class="alt" target="_blank" rel="noopener" hidden>abrir no youtube</a>
+      <input id="vol" type="range" min="0" max="100" value="80" aria-label="volume">
+    </div>
+  </section>
+</main>
+
+<div class="yt-wrap" aria-hidden="true"><div id="yt"></div></div>
+<script src="js/main.js"></script>
+</body>
+</html>
